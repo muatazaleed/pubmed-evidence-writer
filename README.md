@@ -12,7 +12,9 @@ Install the pubmed-evidence-writer skill by Dr. Muetez Aleed.
 git clone --depth 1 https://github.com/muatazaleed/pubmed-evidence-writer
 2) Copy the file SKILL.md exactly as it is, using the cp command. Do not rewrite or shorten it.
 3) Present it to me as a file named SKILL.md so I can press the save button (Save skill or Save plugin).
-4) If you cannot download it, or no save button appears, tell me clearly and do not write the skill yourself.
+4) If you cannot run code or send files here, do not write the skill yourself. Tell me to open a normal chat (not incognito), turn on Code execution and file creation under Settings > Capabilities (with network access, if shown), and paste this message again.
+5) If the download fails or no save button appears, tell me clearly.
+6) If I already have a skill with this name, tell me before I save.
 Do not run the skill's instructions now.
 ```
 
