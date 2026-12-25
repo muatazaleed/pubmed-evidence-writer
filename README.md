@@ -29,10 +29,6 @@ If the download fails, turn on **Code execution** and internet access for it und
 4. Answer two questions: publication period and number of studies.
 5. You get the article, the references and a quotations PDF.
 
-## ChatGPT
-Plugins → Skills → Add → Upload from your computer → `pubmed-evidence-writer-chatgpt.zip`.
-According to OpenAI's help center, this is available on Business, Enterprise, Healthcare and Edu accounts.
-
 ## Disclaimer
 This is an assistive tool and it can make mistakes. Always check the original sources before any clinical decision.
 
