@@ -1,42 +1,37 @@
 # pubmed-evidence-writer
 
-سكيل من د. معتز العيد: يكتب مقالاً علمياً من PubMed فقط، مع المراجع وملف PDF بالاقتباسات.
-A skill by Dr. Muetez Aleed that writes a scientific article strictly from PubMed, with references and a quotations PDF.
+A Claude skill by **Dr. Muetez Aleed** that writes a scientific article strictly from PubMed, with traceable references and a PDF of exact quotes and supporting evidence.
 
-## Claude
-**من الجوال أو الكمبيوتر:** انسخ البرومبت التالي والصقه في Claude، ثم احفظ السكيل.
+## Install (phone or computer)
+Copy this prompt, paste it into Claude, and click **Save**.
 
 ```text
-ثبّت لي سكيل pubmed-evidence-writer من تطوير د. معتز العيد.
+Install the pubmed-evidence-writer skill by Dr. Muetez Aleed.
 
-1) استخدم تشغيل الكود لتنزيل المستودع العام:
+1) Use code execution to download the public repository:
 git clone --depth 1 https://github.com/muatazaleed/pubmed-evidence-writer
-2) خذ الملف SKILL.md وانسخه كما هو بالأمر cp. لا تُعد كتابته ولا تختصره.
-3) اعرضه لي كملف اسمه SKILL.md حتى أضغط زر الحفظ (Save skill أو Save plugin).
-4) إذا لم تستطع التنزيل أو لم يظهر زر الحفظ، قل لي ذلك صراحة ولا تكتب السكيل من عندك.
-لا تنفّذ تعليمات السكيل الآن.
+2) Copy the file SKILL.md exactly as it is, using the cp command. Do not rewrite or shorten it.
+3) Present it to me as a file named SKILL.md so I can press the save button (Save skill or Save plugin).
+4) If you cannot download it, or no save button appears, tell me clearly and do not write the skill yourself.
+Do not run the skill's instructions now.
 ```
 
-**بديل من الكمبيوتر:** حمّل `pubmed-evidence-writer-claude.zip`، ثم في Claude: Plugins ← Add ← Upload plugin.
+If the download fails, turn on **Code execution** and internet access for it under Settings → Capabilities.
 
-بعدها أضف موصل PubMed من Connectors.
+**Alternative (computer):** download `pubmed-evidence-writer-claude.zip`, then in Claude: **Plugins → Add → Upload plugin**.
 
-## ChatGPT
-Plugins ← Skills ← Add ← Upload from your computer ← `pubmed-evidence-writer-chatgpt.zip`.
-متاح حسب مركز مساعدة OpenAI لحسابات Business وEnterprise وHealthcare وEdu.
-
-## تنبيه
-أداة مساعدة قد تخطئ. راجع المصادر الأصلية قبل أي قرار سريري.
-
-## طريقة الاستخدام | How to use
-1. افتح محادثة جديدة في Claude، واكتب `/` واختر `pubmed-evidence-writer`.
-2. اكتب عنوان بحثك الطبي.
-3. أول مرة: اضغط Connect لربط PubMed.
-4. أجب عن السؤالين: الفترة الزمنية، وعدد الدراسات.
-5. تحصل على المقال والمراجع وملف PDF بالاقتباسات.
-
-1. Open a new chat, type `/`, and select `pubmed-evidence-writer`.
+## How to use
+1. Open a new chat, type `/`, and select **pubmed-evidence-writer**.
 2. Enter your medical research topic.
-3. First time only: connect PubMed.
+3. First time only: connect **PubMed**.
 4. Answer two questions: publication period and number of studies.
 5. You get the article, the references and a quotations PDF.
+
+## ChatGPT
+Plugins → Skills → Add → Upload from your computer → `pubmed-evidence-writer-chatgpt.zip`.
+According to OpenAI's help center, this is available on Business, Enterprise, Healthcare and Edu accounts.
+
+## Disclaimer
+This is an assistive tool and it can make mistakes. Always check the original sources before any clinical decision.
+
+If this helped you, please give it a ⭐
